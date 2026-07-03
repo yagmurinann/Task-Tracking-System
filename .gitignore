@@ -1,0 +1,8 @@
+# .NET derleme klasörleri (GitHub'a gitmemeli)
+bin/
+obj/
+*.user
+
+# Veritabanı dosyası (Herkes yerelde sıfırdan oluştursun)
+*.db
+*.db-journal
